@@ -1,0 +1,170 @@
+/*Opmaak voor de hele site*/
+html {
+  font-family: Arial, sans-serif;
+  background-color: black;
+}
+body {
+  background-color: whitesmoke;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Opmaak voor de header en teksten*/
+header {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)),
+    url("../img/natuur-bij-ede-3.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 250px;
+  margin-bottom: 24px;
+  padding: 20px;
+}
+header h1 {
+  font-family: "Monsieur La Doulaise", cursive;
+  color: red;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 65px;
+  margin: 0;
+}
+h1 {
+  color: black;
+}
+p {
+  color: black;
+  line-height: 1.6;
+}
+
+/* Standaard (mobile first) - vanaf 0px */
+* {
+  box-sizing: border-box;
+}
+.artikel-met-foto {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.artikel-met-foto img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+.rij {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+.rij::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+[class*="col-"] {
+  float: left;
+  padding: 10px;
+  width: 100%;
+}
+.blok1 {
+  background-color: lightblue;
+  padding: 20px;
+}
+.blok1 ul {
+  padding-left: 18px;
+}
+.blok1 li {
+  margin-bottom: 10px;
+  font-size: 90%;
+}
+.blok2 {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Opmaak voor de footer */
+footer {
+  clear: both;
+  width: 100%;
+  border-top: 2px solid skyblue;
+  margin: 24px 0 0 0;
+  padding: 20px;
+  text-align: center;
+  font-size: 90%;
+  color: #6c757d;
+}
+footer a {
+  color: skyblue;
+  text-decoration: none;
+  font-weight: bold;
+}
+footer a:hover {
+  color: rgb(104, 104, 225);
+}
+footer a:active {
+  color: rgb(6, 6, 74);
+}
+
+/* Tablets - vanaf 768px en breder */
+@media only screen and (min-width: 768px) {
+  .col-1 {
+    width: 8.33%;
+  }
+  .col-2 {
+    width: 16.66%;
+  }
+  .col-3 {
+    width: 25%;
+  }
+  .col-4 {
+    width: 33.33%;
+  }
+  .col-5 {
+    width: 41.66%;
+  }
+  .col-6 {
+    width: 50%;
+  }
+  .col-7 {
+    width: 58.33%;
+  }
+  .col-8 {
+    width: 66.66%;
+  }
+  .col-9 {
+    width: 75%;
+  }
+  .col-10 {
+    width: 83.33%;
+  }
+  .col-11 {
+    width: 91.66%;
+  }
+  .col-12 {
+    width: 100%;
+  }
+  .artikel-met-foto {
+    flex-direction: row;
+    align-items: center;
+  }
+  .artikel-met-foto .tekst {
+    flex: 1;
+  }
+  .artikel-met-foto img {
+    width: 180px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+  .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
